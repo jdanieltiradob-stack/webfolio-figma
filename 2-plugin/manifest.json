@@ -1,0 +1,13 @@
+{
+  "name": "Webfolio: terminar la home",
+  "id": "webfolio-terminar-home",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": { "allowedDomains": ["none"] },
+  "menu": [
+    { "name": "1. Armar la home", "command": "home" },
+    { "name": "2. Usar las fuentes de la ronda 5", "command": "fuentes" }
+  ]
+}
