@@ -22,3 +22,10 @@ Material para llevar la home del webfolio de Daniel Tirado a Figma.
 - Cuando esté listo para revisión, abre o actualiza una única solicitud de integración (PR) hacia main. Incluye cambios, pruebas, pendientes y vistas cuando corresponda. Entrega a Daniel el enlace. Si hay nuevos cambios, pide revisar la versión actualizada.
 - Solo Daniel integra a main mediante Merge en GitHub. Los asistentes nunca hacen commits o envíos directos a main, integran PR, activan auto-merge, fuerzan envíos ni omiten las protecciones locales. La aprobación de una idea de diseño es independiente de la integración.
 - Después de la integración, actualiza main local con git pull --ff-only desde main con la carpeta limpia. Conserva las ramas hasta que Daniel indique su eliminación.
+
+### Cuándo guardar un punto de recuperación
+
+- Antes de aplicar una decisión arriesgada, guarda el estado actual y verifica su respaldo en GitHub. Si ya está respaldado, identifica el commit al que se puede volver. Si falla el respaldo, detente antes de asumir el riesgo.
+- Después de cada cambio importante, comprueba el resultado y guarda un commit separado que explique qué cambió y por qué. No acumules decisiones independientes hasta el cierre.
+- Cuando Daniel indique que va a descansar, pausar o terminar, guarda el avance de la tarea aunque esté incompleto. Identifica los borradores como trabajo en curso y anota en el mensaje del commit qué falta y cómo retomar. No hagas commits vacíos.
+- En los tres casos, usa la rama de trabajo, revisa los archivos, excluye material sensible o ajeno, sube el avance y verifica que GitHub tenga el mismo commit. Al cerrar, informa la rama, el último commit, cualquier pendiente sin respaldar y el siguiente paso. Solo Daniel integra a main.
